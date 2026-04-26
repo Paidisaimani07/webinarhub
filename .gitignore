@@ -1,0 +1,14 @@
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+.DS_Store
+.idea/
+*.iml
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
